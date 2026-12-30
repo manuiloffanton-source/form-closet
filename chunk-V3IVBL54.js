@@ -1,0 +1,1 @@
+import{b as t,c as l,d as o}from"./chunk-OFVMTJ2N.js";var n=t(l()),e=t(o());function i(s){let u=(0,n.lazy)(s);return function(a){return(0,e.jsx)(n.Suspense,{fallback:(0,e.jsx)("div",{className:"empty",role:"status",children:"\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430\u2026"}),children:(0,e.jsx)(u,{...a})})}}export{i as a};
